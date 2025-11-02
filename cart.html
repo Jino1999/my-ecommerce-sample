@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Cart — Bloom & Co.</title>
+
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <header class="bg-white sticky top-0 z-40 border-b">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-xl text-brand">Bloom & Co.</a>
+      <a href="shop.html" class="px-3 py-2 rounded hover:bg-gray-100">Continue Shopping</a>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 py-8">
+    <h1 class="text-2xl font-bold mb-4">Your Cart</h1>
+    <div id="cart-wrap" class="bg-white rounded-lg shadow p-6">
+      <div id="cart-items" class="grid gap-4"></div>
+      <div id="cart-empty" class="text-center text-gray-500 py-12">Your cart is empty. <a href="shop.html" class="text-brand-accent">Continue shopping</a></div>
+      <div id="cart-summary" class="mt-6 hidden">
+        <div class="flex items-center justify-between text-lg font-semibold"><span>Total</span><span id="cart-total">₱0</span></div>
+        <div class="mt-4 flex gap-3"><a href="shop.html" class="px-4 py-2 rounded border">Continue shopping</a><button id="checkout" class="px-4 py-2 rounded bg-brand text-white">Checkout</button></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Tailwind CSS first -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/tailwind-config.js"></script>
+
+<!-- Products + cart helpers -->
+<script src="assets/products.js"></script>
+<script src="assets/main.js"></script> <!-- defines updateCount() and addToCart() -->
+
+<!-- Page-specific scripts -->
+<script src="assets/shop.js"></script>   <!-- renders product grid -->
+<script src="assets/cart.js"></script>   <!-- renders cart page -->
+
+<!-- Footer logic -->
+<script src="assets/footer-cart.js"></script> <!-- uses updateCount() -->
+
+</body>
+</html>
+
